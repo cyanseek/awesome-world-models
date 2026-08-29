@@ -1,0 +1,476 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "slug": "awesome-world-models",
+    "title": "Awesome World Models",
+    "title_zh": "Awesome World Models：世界模型精选指南",
+    "description": "A decision-first, bilingual guide to learned dynamics, predictive representations, interactive simulators, and evaluation.",
+    "description_zh": "面向学习动力学、预测表征、交互式模拟器与评测的决策优先双语指南。",
+    "updated": "2026-08-30"
+  },
+  "tracks": [
+    {
+      "id": "control",
+      "label_en": "Control and planning",
+      "label_zh": "控制与规划",
+      "description_en": "World models used for policy learning, search, and latent-space planning.",
+      "description_zh": "用于策略学习、搜索与潜空间规划的世界模型。"
+    },
+    {
+      "id": "representations",
+      "label_en": "Predictive representations",
+      "label_zh": "预测表征",
+      "description_en": "Models that predict in representation space rather than reconstructing every pixel.",
+      "description_zh": "在表征空间进行预测、而非重建每个像素的模型。"
+    },
+    {
+      "id": "interactive-video",
+      "label_en": "Interactive video worlds",
+      "label_zh": "交互式视频世界",
+      "description_en": "Generative environments conditioned on actions, prompts, or player input.",
+      "description_zh": "由动作、提示或玩家输入驱动的生成式环境。"
+    },
+    {
+      "id": "robotics",
+      "label_en": "Robotics",
+      "label_zh": "机器人",
+      "description_en": "Predictive models used for robot data generation, planning, or policy learning.",
+      "description_zh": "用于机器人数据生成、规划或策略学习的预测模型。"
+    },
+    {
+      "id": "driving",
+      "label_en": "Autonomous driving",
+      "label_zh": "自动驾驶",
+      "description_en": "Learned simulators and future predictors for driving scenes.",
+      "description_zh": "面向驾驶场景的学习式模拟器与未来预测模型。"
+    },
+    {
+      "id": "evaluation",
+      "label_en": "Evaluation environments",
+      "label_zh": "评测环境",
+      "description_en": "Controlled environments for measuring prediction, planning, and policy quality.",
+      "description_zh": "用于衡量预测、规划与策略质量的受控环境。"
+    }
+  ],
+  "items": [
+    {
+      "id": "world-models",
+      "title": "World Models",
+      "year": 2018,
+      "kind": "model",
+      "track": "control",
+      "level": "start",
+      "summary_en": "A compact visual introduction to learning compressed dynamics and training a controller inside the learned model.",
+      "summary_zh": "以直观方式介绍压缩动力学学习，以及如何在学习到的模型内部训练控制器。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/1803.10122"},
+        {"label": "project", "url": "https://worldmodels.github.io/"},
+        {"label": "code", "url": "https://github.com/hardmaru/WorldModelsExperiments"}
+      ]
+    },
+    {
+      "id": "planet",
+      "title": "PlaNet: Learning Latent Dynamics for Planning from Pixels",
+      "year": 2019,
+      "kind": "model",
+      "track": "control",
+      "level": "start",
+      "summary_en": "Establishes latent dynamics planning from images and makes the model-predictive-control loop explicit.",
+      "summary_zh": "奠定从图像学习潜在动力学进行规划的路线，并清楚呈现模型预测控制闭环。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/1811.04551"},
+        {"label": "project", "url": "https://planetrl.github.io/"},
+        {"label": "code", "url": "https://github.com/google-research/planet"}
+      ]
+    },
+    {
+      "id": "dreamer",
+      "title": "Dream to Control: Learning Behaviors by Latent Imagination",
+      "year": 2019,
+      "kind": "model",
+      "track": "control",
+      "level": "start",
+      "summary_en": "Moves from online planning to actor-critic learning on imagined latent trajectories.",
+      "summary_zh": "把路线从在线规划推进到在潜在想象轨迹上进行 actor-critic 学习。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/1912.01603"},
+        {"label": "project", "url": "https://danijar.com/project/dreamer/"},
+        {"label": "code", "url": "https://github.com/danijar/dreamer"}
+      ]
+    },
+    {
+      "id": "dreamerv2",
+      "title": "DreamerV2: Mastering Atari with Discrete World Models",
+      "year": 2020,
+      "kind": "model",
+      "track": "control",
+      "level": "deepen",
+      "summary_en": "Shows how discrete latent states and imagination-based learning scale to visually diverse Atari tasks.",
+      "summary_zh": "展示离散潜在状态与想象学习如何扩展到视觉多样的 Atari 任务。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2010.02193"},
+        {"label": "project", "url": "https://danijar.com/project/dreamerv2/"},
+        {"label": "code", "url": "https://github.com/danijar/dreamerv2"}
+      ]
+    },
+    {
+      "id": "dreamerv3",
+      "title": "DreamerV3: Mastering Diverse Domains through World Models",
+      "year": 2023,
+      "kind": "model",
+      "track": "control",
+      "level": "build",
+      "summary_en": "A strong general-purpose reference for robust world-model reinforcement learning across varied domains.",
+      "summary_zh": "跨多类任务实现稳健世界模型强化学习的重要通用参考。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2301.04104"},
+        {"label": "project", "url": "https://danijar.com/project/dreamerv3/"},
+        {"label": "code", "url": "https://github.com/danijar/dreamerv3"}
+      ]
+    },
+    {
+      "id": "muzero",
+      "title": "MuZero: Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model",
+      "year": 2019,
+      "kind": "model",
+      "track": "control",
+      "level": "deepen",
+      "summary_en": "Separates decision-relevant latent dynamics from full observation reconstruction and couples them to tree search.",
+      "summary_zh": "把决策相关潜在动力学与完整观测重建分离，并将其接入树搜索。",
+      "artifacts": ["paper", "project"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/1911.08265"},
+        {"label": "project", "url": "https://deepmind.google/discover/blog/muzero-mastering-go-chess-shogi-and-atari-without-rules/"}
+      ]
+    },
+    {
+      "id": "tdmpc2",
+      "title": "TD-MPC2: Scalable, Robust World Models for Continuous Control",
+      "year": 2023,
+      "kind": "model",
+      "track": "control",
+      "level": "build",
+      "summary_en": "A practical latent world-model baseline for multi-task continuous control with public training code.",
+      "summary_zh": "面向多任务连续控制的实用潜在世界模型基线，并提供公开训练代码。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2310.16828"},
+        {"label": "project", "url": "https://www.nicklashansen.com/td-mpc2/"},
+        {"label": "code", "url": "https://github.com/nicklashansen/tdmpc2"}
+      ]
+    },
+    {
+      "id": "ijepa",
+      "title": "I-JEPA: Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+      "year": 2023,
+      "kind": "model",
+      "track": "representations",
+      "level": "start",
+      "summary_en": "Introduces prediction in abstract representation space as an alternative to pixel-level reconstruction.",
+      "summary_zh": "引入抽象表征空间预测，作为像素级重建之外的另一条路线。",
+      "artifacts": ["paper", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2301.08243"},
+        {"label": "code", "url": "https://github.com/facebookresearch/ijepa"}
+      ]
+    },
+    {
+      "id": "vjepa",
+      "title": "V-JEPA: Revisiting Feature Prediction for Learning Visual Representations from Video",
+      "year": 2024,
+      "kind": "model",
+      "track": "representations",
+      "level": "deepen",
+      "summary_en": "Extends joint-embedding prediction to video and tests whether latent prediction learns useful motion-aware features.",
+      "summary_zh": "把联合嵌入预测扩展到视频，并检验潜在预测能否学习有用的运动表征。",
+      "artifacts": ["paper", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2404.08471"},
+        {"label": "code", "url": "https://github.com/facebookresearch/jepa"}
+      ]
+    },
+    {
+      "id": "vjepa2",
+      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+      "year": 2025,
+      "kind": "model",
+      "track": "representations",
+      "level": "build",
+      "summary_en": "Connects large-scale video pretraining to prediction and planning, including a robot-planning evaluation path.",
+      "summary_zh": "连接大规模视频预训练、预测与规划，并提供机器人规划评测路径。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2506.09985"},
+        {"label": "project", "url": "https://ai.meta.com/vjepa/"},
+        {"label": "code", "url": "https://github.com/facebookresearch/vjepa2"}
+      ]
+    },
+    {
+      "id": "dino-wm",
+      "title": "DINO-WM: World Models on Pre-Trained Visual Features Enable Zero-Shot Planning",
+      "year": 2025,
+      "kind": "model",
+      "track": "representations",
+      "level": "build",
+      "summary_en": "A compact test of planning with pretrained visual features rather than a task-specific pixel decoder.",
+      "summary_zh": "检验使用预训练视觉特征、而非任务专用像素解码器进行规划的简洁方案。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://proceedings.mlr.press/v267/zhou25t.html"},
+        {"label": "project", "url": "https://dino-wm.github.io/"},
+        {"label": "code", "url": "https://github.com/gaoyuezhou/dino_wm"}
+      ]
+    },
+    {
+      "id": "videogpt",
+      "title": "VideoGPT: Video Generation using VQ-VAE and Transformers",
+      "year": 2021,
+      "kind": "model",
+      "track": "interactive-video",
+      "level": "start",
+      "summary_en": "A clear autoregressive baseline for learning discrete video tokens before action-conditioned interactive worlds.",
+      "summary_zh": "学习离散视频 token 的清晰自回归基线，是理解动作条件交互世界的前置参考。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2104.10157"},
+        {"label": "project", "url": "https://wilson1yan.github.io/videogpt/index.html"},
+        {"label": "code", "url": "https://github.com/wilson1yan/VideoGPT"}
+      ]
+    },
+    {
+      "id": "genie",
+      "title": "Genie: Generative Interactive Environments",
+      "year": 2024,
+      "kind": "model",
+      "track": "interactive-video",
+      "level": "start",
+      "summary_en": "Demonstrates action-controllable platformer environments learned from unlabeled internet video.",
+      "summary_zh": "展示如何从无动作标注的互联网视频学习可由动作控制的平台游戏环境。",
+      "artifacts": ["paper", "project"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2402.15391"},
+        {"label": "project", "url": "https://deepmind.google/research/publications/60474/"}
+      ]
+    },
+    {
+      "id": "genie2",
+      "title": "Genie 2: A Large-Scale Foundation World Model",
+      "year": 2024,
+      "kind": "report",
+      "track": "interactive-video",
+      "level": "deepen",
+      "summary_en": "A primary-source report on generating diverse playable 3D environments from a single prompt image.",
+      "summary_zh": "关于从单张提示图像生成多样可交互 3D 环境的一手系统报告。",
+      "artifacts": ["report"],
+      "links": [
+        {"label": "report", "url": "https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/"}
+      ]
+    },
+    {
+      "id": "sora-world-simulators",
+      "title": "Video Generation Models as World Simulators",
+      "year": 2024,
+      "kind": "report",
+      "track": "interactive-video",
+      "level": "deepen",
+      "summary_en": "An influential primary-source argument for interpreting scaled video generation through a world-simulation lens.",
+      "summary_zh": "具有影响力的一手技术论述，提出从世界模拟视角理解大规模视频生成。",
+      "artifacts": ["report"],
+      "links": [
+        {"label": "report", "url": "https://openai.com/index/video-generation-models-as-world-simulators/"}
+      ]
+    },
+    {
+      "id": "gamengen",
+      "title": "GameNGen: Diffusion Models Are Real-Time Game Engines",
+      "year": 2024,
+      "kind": "model",
+      "track": "interactive-video",
+      "level": "deepen",
+      "summary_en": "A focused case study of real-time action-conditioned game simulation with a diffusion model.",
+      "summary_zh": "使用扩散模型进行实时动作条件游戏模拟的集中案例。",
+      "artifacts": ["paper", "project"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2408.14837"},
+        {"label": "project", "url": "https://gamengen.github.io/"}
+      ]
+    },
+    {
+      "id": "diamond",
+      "title": "DIAMOND: Diffusion for World Modeling",
+      "year": 2024,
+      "kind": "model",
+      "track": "interactive-video",
+      "level": "build",
+      "summary_en": "An open diffusion world model with agent-learning experiments and a tractable code path.",
+      "summary_zh": "开放的扩散世界模型，包含智能体学习实验与可检查的代码路径。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2405.12399"},
+        {"label": "project", "url": "https://diamond-wm.github.io/"},
+        {"label": "code", "url": "https://github.com/eloialonso/diamond"}
+      ]
+    },
+    {
+      "id": "oasis",
+      "title": "Oasis: A Universe in a Transformer",
+      "year": 2024,
+      "kind": "model",
+      "track": "interactive-video",
+      "level": "build",
+      "summary_en": "An open, real-time action-conditioned Minecraft world model useful for inspecting interactive generation end to end.",
+      "summary_zh": "开放的实时动作条件 Minecraft 世界模型，适合端到端检查交互式生成。",
+      "artifacts": ["paper", "public-code", "weights"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2411.03425"},
+        {"label": "code", "url": "https://github.com/etched-ai/open-oasis"},
+        {"label": "weights", "url": "https://huggingface.co/Etched/oasis-500m"}
+      ]
+    },
+    {
+      "id": "cosmos",
+      "title": "Cosmos World Foundation Model Platform for Physical AI",
+      "year": 2025,
+      "kind": "model",
+      "track": "interactive-video",
+      "level": "build",
+      "summary_en": "An open platform for physical-AI video generation, tokenization, and guardrails with released code and weights.",
+      "summary_zh": "面向物理 AI 视频生成、token 化与防护的开放平台，并发布代码和权重。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2501.03575"},
+        {"label": "project", "url": "https://www.nvidia.com/en-us/ai/cosmos/"},
+        {"label": "code", "url": "https://github.com/NVIDIA/Cosmos"}
+      ]
+    },
+    {
+      "id": "unisim",
+      "title": "UniSim: Learning Interactive Real-World Simulators",
+      "year": 2023,
+      "kind": "model",
+      "track": "robotics",
+      "level": "start",
+      "summary_en": "Frames a generative video model as an interactive simulator for embodied agents and policy evaluation.",
+      "summary_zh": "把生成式视频模型作为具身智能体与策略评测的交互模拟器。",
+      "artifacts": ["paper", "project"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2310.06114"},
+        {"label": "project", "url": "https://universal-simulator.github.io/"}
+      ]
+    },
+    {
+      "id": "robodreamer",
+      "title": "RoboDreamer: Learning Compositional World Models for Robot Imagination",
+      "year": 2024,
+      "kind": "model",
+      "track": "robotics",
+      "level": "build",
+      "summary_en": "Uses language-guided video prediction for compositional robot planning and exposes an implementation for inspection.",
+      "summary_zh": "使用语言引导的视频预测进行组合式机器人规划，并公开实现供检查。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://proceedings.mlr.press/v235/zhou24f.html"},
+        {"label": "project", "url": "https://robovideo.github.io/"},
+        {"label": "code", "url": "https://github.com/rainbow979/robodreamer"}
+      ]
+    },
+    {
+      "id": "genie-envisioner",
+      "title": "Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation",
+      "year": 2025,
+      "kind": "model",
+      "track": "robotics",
+      "level": "build",
+      "summary_en": "Combines predictive video, policy learning, and robot data generation in an openly inspectable platform.",
+      "summary_zh": "在可公开检查的平台中结合预测视频、策略学习与机器人数据生成。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2508.05635"},
+        {"label": "project", "url": "https://genie-envisioner.github.io/"},
+        {"label": "code", "url": "https://github.com/AgibotTech/Genie-Envisioner-V1"}
+      ]
+    },
+    {
+      "id": "gaia1",
+      "title": "GAIA-1: A Generative World Model for Autonomous Driving",
+      "year": 2023,
+      "kind": "model",
+      "track": "driving",
+      "level": "start",
+      "summary_en": "A primary reference for conditioning driving-scene generation on video, text, and vehicle actions.",
+      "summary_zh": "以视频、文本和车辆动作作为条件生成驾驶场景的主要参考。",
+      "artifacts": ["paper"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2309.17080"}
+      ]
+    },
+    {
+      "id": "drivedreamer",
+      "title": "DriveDreamer: Towards Real-World-Driven World Models for Autonomous Driving",
+      "year": 2023,
+      "kind": "model",
+      "track": "driving",
+      "level": "build",
+      "summary_en": "An open driving world-model baseline conditioned on structured traffic information and actions.",
+      "summary_zh": "以结构化交通信息和动作作为条件的开放驾驶世界模型基线。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2309.09777"},
+        {"label": "project", "url": "https://drivedreamer.github.io/"},
+        {"label": "code", "url": "https://github.com/JeffWang987/DriveDreamer"}
+      ]
+    },
+    {
+      "id": "ale",
+      "title": "Arcade Learning Environment",
+      "year": 2013,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "start",
+      "summary_en": "The controlled Atari interface behind many classic world-model and model-based reinforcement-learning comparisons.",
+      "summary_zh": "许多经典世界模型与基于模型强化学习比较所使用的受控 Atari 接口。",
+      "artifacts": ["paper", "benchmark", "public-code", "docs"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/1207.4708"},
+        {"label": "code", "url": "https://github.com/Farama-Foundation/Arcade-Learning-Environment"},
+        {"label": "docs", "url": "https://ale.farama.org/"}
+      ]
+    },
+    {
+      "id": "dm-control",
+      "title": "DeepMind Control Suite",
+      "year": 2018,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "build",
+      "summary_en": "A standard continuous-control suite for testing visual prediction, latent dynamics, and control under known physics.",
+      "summary_zh": "标准连续控制套件，可在已知物理系统中测试视觉预测、潜在动力学与控制。",
+      "artifacts": ["paper", "benchmark", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/1801.00690"},
+        {"label": "code", "url": "https://github.com/google-deepmind/dm_control"}
+      ]
+    },
+    {
+      "id": "waymax",
+      "title": "Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research",
+      "year": 2023,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "build",
+      "summary_en": "A data-driven driving simulator for controlled closed-loop evaluation of agents and learned scene dynamics.",
+      "summary_zh": "数据驱动的驾驶模拟器，用于受控闭环评测智能体与学习式场景动力学。",
+      "artifacts": ["paper", "benchmark", "public-code", "docs"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2310.08710"},
+        {"label": "code", "url": "https://github.com/waymo-research/waymax"},
+        {"label": "docs", "url": "https://waymo-research.github.io/waymax/docs/getting_started.html"}
+      ]
+    }
+  ]
+}

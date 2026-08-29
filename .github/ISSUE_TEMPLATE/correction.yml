@@ -1,0 +1,24 @@
+name: Report a correction
+description: Fix a title, link, label, translation, scope, or factual description.
+title: "[Correction]: "
+labels: [correction]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Catalog item or page
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary source supporting the correction
+      description: Include URLs and enough context to verify the change.
+    validations:
+      required: true

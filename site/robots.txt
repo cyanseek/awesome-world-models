@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cyanseek.github.io/awesome-world-models/sitemap.xml

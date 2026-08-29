@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#121b36">
+    <meta name="description" content="Search a curated bilingual catalog of world models, predictive representations, interactive simulators, and evaluations.">
+    <meta name="keywords" content="world models, model-based reinforcement learning, video world model, predictive representation, robotics, awesome list">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Awesome World Models — a decision-first field guide">
+    <meta property="og:description" content="Find world-model resources by research role, learning stage, resource type, and public artifact.">
+    <meta property="og:url" content="https://cyanseek.github.io/awesome-world-models/">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://cyanseek.github.io/awesome-world-models/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <title>Awesome World Models — Search the field</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Awesome World Models Catalog",
+        "description": "A bilingual curated catalog of learned dynamics, predictive representations, interactive simulators, and evaluation environments.",
+        "url": "https://cyanseek.github.io/awesome-world-models/",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "inLanguage": ["en", "zh-CN"],
+        "isAccessibleForFree": true
+      }
+    </script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#results">Skip to results</a>
+    <header class="hero">
+      <nav class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="https://github.com/cyanseek/awesome-world-models">Awesome World Models</a>
+        <div class="nav-actions">
+          <a href="https://github.com/cyanseek/awesome-world-models" data-i18n="repository">Repository</a>
+          <button id="language" class="quiet-button" type="button" aria-label="Switch language">中文</button>
+        </div>
+      </nav>
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow" data-i18n="eyebrow">A map of models that predict</p>
+          <h1 data-i18n="headline">Choose the world-model path that matches your question.</h1>
+          <p class="lede" data-i18n="lede">Search a compact bilingual catalog by research role, learning stage, resource type, and public artifact.</p>
+        </div>
+        <dl class="stats" aria-label="Catalog statistics">
+          <div><dt id="resource-count">—</dt><dd data-i18n="resources">curated resources</dd></div>
+          <div><dt id="code-count">—</dt><dd data-i18n="codeAvailable">with public code</dd></div>
+          <div><dt id="track-count">—</dt><dd data-i18n="tracks">research tracks</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <main>
+      <section class="search-panel" aria-labelledby="find-heading">
+        <div class="section-heading">
+          <div><p class="eyebrow" data-i18n="catalog">Catalog</p><h2 id="find-heading" data-i18n="find">Filter the field</h2></div>
+          <button id="clear" class="quiet-button" type="button" data-i18n="clear">Clear filters</button>
+        </div>
+        <div class="controls">
+          <label class="search-control">
+            <span data-i18n="searchLabel">Search titles and bilingual summaries</span>
+            <input id="search" type="search" autocomplete="off" placeholder="Try “planning”, “视频”, or “Dreamer”">
+          </label>
+          <label><span data-i18n="trackLabel">Track</span><select id="track"><option value="" data-i18n="allTracks">All tracks</option></select></label>
+          <label>
+            <span data-i18n="levelLabel">Learning path</span>
+            <select id="level">
+              <option value="" data-i18n="allLevels">All levels</option>
+              <option value="start" data-i18n="start">Start</option>
+              <option value="deepen" data-i18n="deepen">Deepen</option>
+              <option value="build" data-i18n="build">Build</option>
+            </select>
+          </label>
+          <label><span data-i18n="kindLabel">Resource type</span><select id="kind"><option value="" data-i18n="allKinds">All types</option></select></label>
+          <label><span data-i18n="artifactLabel">Public artifact</span><select id="artifact"><option value="" data-i18n="allArtifacts">Any artifact</option></select></label>
+        </div>
+        <p class="hint" data-i18n="shortcut">Press / to focus search. Filters are reflected in the URL so you can share a view.</p>
+      </section>
+
+      <section aria-live="polite" aria-busy="true" id="results-section">
+        <div class="result-bar"><p id="result-count" data-i18n="loading">Loading catalog…</p><p id="reviewed"></p></div>
+        <div id="results" class="card-grid"></div>
+        <div id="empty" class="empty" hidden><h2 data-i18n="emptyTitle">No matching resources</h2><p data-i18n="emptyText">Try a broader search or clear one of the filters.</p></div>
+      </section>
+    </main>
+
+    <footer>
+      <p data-i18n="boundary">Plausible video, useful representations, correct dynamics, and better control are different claims.</p>
+      <p><a href="https://github.com/cyanseek/awesome-world-models/blob/main/CONTRIBUTING.md" data-i18n="contribute">Propose a resource or correction</a> · <a href="https://github.com/cyanseek/awesome-world-models/blob/main/data/catalog.json">JSON</a> · <a href="https://github.com/cyanseek/awesome-vla" data-i18n="companion">VLA companion</a></p>
+    </footer>
+  </body>
+</html>

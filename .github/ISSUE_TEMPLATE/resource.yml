@@ -1,0 +1,48 @@
+name: Propose a resource
+description: Suggest one high-signal world-model resource for the curated catalog.
+title: "[Resource]: "
+labels: [curation]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Resource title
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Resource type
+      options: [Model, Method, Dataset, Benchmark, Tool, Paper, Report]
+    validations:
+      required: true
+  - type: input
+    id: primary
+    attributes:
+      label: Primary or official URL
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: role
+    attributes:
+      label: Predictive role and reader value
+      description: What is predicted, what conditions the prediction, and what decision or evaluation does it support?
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Public artifacts
+      description: Link code, weights, benchmark assets, or docs. Do not infer availability.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked that this resource is not already listed.
+          required: true
+        - label: I used primary or official links where available.
+          required: true
+        - label: I am not equating plausible video with correct or useful dynamics.
+          required: true

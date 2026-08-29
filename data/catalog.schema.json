@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/cyanseek/awesome-world-models/main/data/catalog.schema.json",
+  "title": "Awesome World Models catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "project", "tracks", "items"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "project": {"$ref": "#/$defs/project"},
+    "tracks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/track"}
+    },
+    "items": {
+      "type": "array",
+      "minItems": 20,
+      "items": {"$ref": "#/$defs/item"}
+    }
+  },
+  "$defs": {
+    "nonEmptyString": {"type": "string", "minLength": 1},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "title", "title_zh", "description", "description_zh", "updated"],
+      "properties": {
+        "slug": {"const": "awesome-world-models"},
+        "title": {"$ref": "#/$defs/nonEmptyString"},
+        "title_zh": {"$ref": "#/$defs/nonEmptyString"},
+        "description": {"$ref": "#/$defs/nonEmptyString"},
+        "description_zh": {"$ref": "#/$defs/nonEmptyString"},
+        "updated": {"type": "string", "format": "date"}
+      }
+    },
+    "track": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label_en", "label_zh", "description_en", "description_zh"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "label_en": {"$ref": "#/$defs/nonEmptyString"},
+        "label_zh": {"$ref": "#/$defs/nonEmptyString"},
+        "description_en": {"$ref": "#/$defs/nonEmptyString"},
+        "description_zh": {"$ref": "#/$defs/nonEmptyString"}
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "year", "kind", "track", "level", "summary_en", "summary_zh", "artifacts", "links"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "title": {"$ref": "#/$defs/nonEmptyString"},
+        "year": {"type": "integer", "minimum": 1990, "maximum": 2100},
+        "kind": {"enum": ["benchmark", "dataset", "method", "model", "paper", "report", "tool"]},
+        "track": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "level": {"enum": ["start", "deepen", "build"]},
+        "summary_en": {"$ref": "#/$defs/nonEmptyString"},
+        "summary_zh": {"$ref": "#/$defs/nonEmptyString"},
+        "artifacts": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"enum": ["benchmark", "dataset", "docs", "paper", "project", "public-code", "report", "weights"]}
+        },
+        "links": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/link"}
+        }
+      }
+    },
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "url"],
+      "properties": {
+        "label": {"enum": ["code", "data", "docs", "paper", "project", "report", "weights"]},
+        "url": {"type": "string", "format": "uri", "pattern": "^https://"}
+      }
+    }
+  }
+}
