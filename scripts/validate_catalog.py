@@ -6,7 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from datetime import UTC, date, datetime
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -67,7 +67,8 @@ def _exact_keys(value: dict[str, object], expected: set[str], where: str) -> lis
 
 def validate(data: object) -> list[str]:
     errors: list[str] = []
-    local_today = datetime.now(UTC).astimezone().date()
+    # A contributor east of UTC can legitimately be on the next calendar day.
+    latest_valid_date = datetime.now(UTC).date() + timedelta(days=1)
     if not isinstance(data, dict):
         return ["catalog root must be an object"]
     errors.extend(_exact_keys(data, ROOT_KEYS, "catalog"))
@@ -83,7 +84,7 @@ def validate(data: object) -> list[str]:
     errors.extend(_exact_keys(project, PROJECT_KEYS, "project"))
     try:
         updated = date.fromisoformat(str(project.get("updated", "")))
-        if updated > local_today:
+        if updated > latest_valid_date:
             errors.append("project.updated cannot be in the future")
     except ValueError:
         errors.append("project.updated must be an ISO date")
@@ -139,7 +140,7 @@ def validate(data: object) -> list[str]:
         else:
             track_counts[track_id] += 1
         year = item.get("year")
-        if not isinstance(year, int) or not 1990 <= year <= local_today.year:
+        if not isinstance(year, int) or not 1990 <= year <= latest_valid_date.year:
             errors.append(f"{where}.year is outside the supported range")
         for field in ("title", "summary_en", "summary_zh"):
             if not isinstance(item.get(field), str) or not item[field].strip():

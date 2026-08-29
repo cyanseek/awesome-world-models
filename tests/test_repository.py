@@ -5,6 +5,8 @@ import json
 import subprocess
 import sys
 import unittest
+from copy import deepcopy
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,6 +30,23 @@ class CatalogTests(unittest.TestCase):
 
     def test_catalog_contract(self):
         self.assertEqual(load_validator().validate(self.data), [])
+
+    def test_catalog_date_allows_the_global_timezone_boundary(self):
+        validator = load_validator()
+        tomorrow_utc = datetime.now(UTC).date() + timedelta(days=1)
+        boundary_data = deepcopy(self.data)
+        boundary_data["project"]["updated"] = tomorrow_utc.isoformat()
+        self.assertNotIn(
+            "project.updated cannot be in the future",
+            validator.validate(boundary_data),
+        )
+        boundary_data["project"]["updated"] = (
+            tomorrow_utc + timedelta(days=1)
+        ).isoformat()
+        self.assertIn(
+            "project.updated cannot be in the future",
+            validator.validate(boundary_data),
+        )
 
     def test_published_schema_matches_catalog_version(self):
         schema = json.loads(
