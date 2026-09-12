@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://cyanseek.github.io/awesome-world-models/updates.xml</id>
+  <title>Awesome World Models — catalog updates</title>
+  <updated>2026-09-12T00:00:00Z</updated>
+  <link href="https://cyanseek.github.io/awesome-world-models/updates.xml" rel="self" type="application/atom+xml" />
+  <link href="https://cyanseek.github.io/awesome-world-models/updates.html" rel="alternate" />
+  <author>
+    <name>Awesome World Models maintainers</name>
+  </author>
+  <entry>
+    <id>https://cyanseek.github.io/awesome-world-models/updates.html#2026-09-12</id>
+    <title>10 additions and primary-source corrections / 新增 10 项资源并核对一手来源</title>
+    <updated>2026-09-12T00:00:00Z</updated>
+    <link href="https://cyanseek.github.io/awesome-world-models/updates.html#2026-09-12" rel="alternate" />
+    <content type="html">&lt;p&gt;Added 10 reading and evaluation resources, bringing the catalog to 37 entries. Corrected titles, locators, or document years. Recent preprints and reports remain reading leads, without claims of independent reproduction.&lt;/p&gt;&lt;p lang="zh-CN"&gt;新增 10 项阅读与评测资源，目录现有 37 项；同时校正标题、定位链接或文献年份。近期预印本和报告作为阅读线索收录，不表示已独立复现。&lt;/p&gt;
+&lt;h3&gt;Added to the catalog · 新收录&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/dreamer4.html"&gt;Dreamer 4: Training Agents Inside of Scalable World Models&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/world-models-roadmap.html"&gt;A Definition and Roadmap for World Models&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/genie3.html"&gt;Genie 3: A New Frontier for World Models&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/lingbot-world.html"&gt;LingBot-World: Advancing Open-source World Models&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/lingbot-va.html"&gt;LingBot-VA: Causal World Modeling for Robot Control&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/cosmos-predict25.html"&gt;Cosmos-Predict2.5: World Simulation with Video Foundation Models for Physical AI&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/gaia2.html"&gt;GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/worldscore.html"&gt;WorldScore: A Unified Evaluation Benchmark for World Generation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/syncworld.html"&gt;SyncWorld: Visual Calibration Enables World Models as Zero-Shot Simulators&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/waymo-world-model.html"&gt;The Waymo World Model: A New Frontier for Autonomous Driving Simulation&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Corrected · 纠错&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/planet.html"&gt;PlaNet: Learning Latent Dynamics for Planning from Pixels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/diamond.html"&gt;DIAMOND: Diffusion for World Modeling: Visual Details Matter in Atari&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/oasis.html"&gt;Oasis: A Universe in a Transformer&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cyanseek.github.io/awesome-world-models/resources/ale.html"&gt;Arcade Learning Environment&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

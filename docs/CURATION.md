@@ -38,6 +38,10 @@ Plausible frames, low reconstruction loss, useful representations, correct dynam
 
 `year` follows the publication year of the linked primary document: the initial preprint year for an arXiv record, the proceedings year for a conference paper, or the release year for an official report. It is not the catalog review date. A newer preprint revision does not change the original year. Artifact labels describe the links actually included; a project page alone does not establish public code or weights.
 
+## Following updates
+
+`data/updates.json` records dated curation batches in both languages. Each batch identifies added and corrected catalog IDs. Its date is the catalog maintenance date, not a paper release date; append a new batch for a new review and preserve past entries. `python scripts/render_catalog.py` rebuilds the Markdown catalogs, readable resource pages, update archive, Atom feed, and sitemap. `--check` detects stale generated content.
+
 ## Language parity
 
 English and Chinese files are equal public interfaces. A contribution is incomplete if it changes the scope, labels, instructions, or promises in only one language.

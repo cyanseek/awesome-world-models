@@ -47,6 +47,8 @@ SyncWorld is a September 2026 preprint. Genie 3 and Waymo World Model are offici
 
 ## Explore the catalog
 
+- **[Shareable resource notes](https://cyanseek.github.io/awesome-world-models/resources/):** a permanent page for each entry, with both languages and primary links; readable without JavaScript.
+- **[Catalog updates](https://cyanseek.github.io/awesome-world-models/updates.html) · [Atom feed](https://cyanseek.github.io/awesome-world-models/updates.xml):** follow dated additions and corrections. Curation dates are separate from paper publication dates.
 - **[Searchable web catalog](https://cyanseek.github.io/awesome-world-models/):** instant bilingual search, shareable filters, mobile-friendly cards, no analytics.
 - **[English catalog](CATALOG.md):** all entries grouped by research track.
 - **[中文目录](CATALOG.zh-CN.md):** the same entries and artifact labels in Chinese.

@@ -66,3 +66,6 @@ footer { padding: 2rem clamp(1.25rem, 5vw, 3rem) 4rem; border-top: 1px solid var
 @media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } .controls { grid-template-columns: repeat(2, 1fr); } .search-control { grid-column: 1 / -1; } .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .hero { padding-inline: 1rem; } .topbar { align-items: flex-start; } .nav-actions > a { display: none; } .stats { grid-template-columns: 1fr; } .stats div { display: grid; grid-template-columns: 4.5rem 1fr; align-items: end; } .controls, .card-grid { grid-template-columns: 1fr; } .section-heading, .result-bar { align-items: flex-start; flex-direction: column; } .card { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+
+.catalog-paths { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.5rem 0 0; }
+.catalog-paths a { padding: 0.55rem 0.85rem; border: 1px solid currentColor; border-radius: 0.5rem; font-size: 0.85rem; }

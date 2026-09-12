@@ -8,6 +8,8 @@ import json
 import sys
 from pathlib import Path
 
+from render_discovery import sync_discovery
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "data" / "catalog.json"
 TARGETS = {"en": ROOT / "CATALOG.md", "zh": ROOT / "CATALOG.zh-CN.md"}
@@ -183,12 +185,13 @@ def main() -> int:
     else:
         SITE_COPY.parent.mkdir(parents=True, exist_ok=True)
         SITE_COPY.write_bytes(SOURCE.read_bytes())
+    stale.extend(sync_discovery(ROOT, data, args.check))
     if stale:
         for path in stale:
             print(f"STALE: {path.relative_to(ROOT)}", file=sys.stderr)
         return 1
     verb = "Checked" if args.check else "Rendered"
-    print(f"{verb} {len(TARGETS) + 1} catalog artifacts")
+    print(f"{verb} catalogs, resource pages, update feed, and sitemap")
     return 0
 
 

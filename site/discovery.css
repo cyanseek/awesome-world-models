@@ -1,0 +1,29 @@
+.document-nav { padding: 1.3rem clamp(1.25rem, 5vw, 3rem); border-bottom: 1px solid var(--line); }
+.document-nav nav, .document-nav nav > div { display: flex; align-items: center; flex-wrap: wrap; gap: 1.2rem; }
+.document-nav nav { justify-content: space-between; }
+.document-nav a { font-size: 0.85rem; }
+.document { max-width: 1120px; margin: 0 auto; padding-top: 3.5rem; }
+.document h1 { max-width: 960px; font-size: clamp(2rem, 4.5vw, 3.8rem); line-height: 1.12; letter-spacing: -0.035em; overflow-wrap: anywhere; }
+.document h1 > span { display: block; margin-top: 0.6rem; font-size: 0.55em; color: var(--muted); letter-spacing: 0; }
+.document h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; font-weight: 500; }
+.document h2 > span { font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.8em; }
+.resource-meta { margin: 1.4rem 0; color: var(--muted); font-size: 0.85rem; }
+.reading-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 2rem 0; }
+.reading-notes section, .evidence-note { padding: 1.5rem; border: 1px solid var(--line); border-radius: 0.9rem; background: var(--panel); }
+.reading-notes h2 { margin-top: 0; }
+.reading-notes p { margin-bottom: 0; font-size: 1.04rem; line-height: 1.8; }
+.source-links, .reading-actions { display: flex; flex-wrap: wrap; gap: 0.8rem 1.5rem; }
+.source-links { padding-left: 1.2rem; }
+.source-links a, .reading-actions a { color: var(--accent-dark); font-weight: 650; }
+.evidence-note { margin: 2rem 0; color: var(--muted); font-size: 0.86rem; }
+.evidence-note p:first-child { margin-top: 0; }
+.evidence-note p:last-child { margin-bottom: 0; }
+.update-entry { padding: 2rem 0; border-top: 1px solid var(--line); margin-top: 2rem; }
+.update-entry li { margin: 0.5rem 0; }
+.document .card-grid { margin-top: 2rem; }
+.document .card p { font-size: 0.87rem; }
+@media (max-width: 700px) {
+  .reading-notes { grid-template-columns: 1fr; }
+  .document-nav nav { align-items: flex-start; flex-direction: column; }
+  .document { padding-top: 2rem; }
+}

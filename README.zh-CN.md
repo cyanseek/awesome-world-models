@@ -47,6 +47,8 @@ SyncWorld 是 2026 年 9 月预印本。Genie 3 和 Waymo World Model 属于官�
 
 ## 探索目录
 
+- **[可分享的资源阅读卡](https://cyanseek.github.io/awesome-world-models/resources/)**：每项资源都有独立页面、中英推荐理由和一手链接，无需 JavaScript 即可阅读。
+- **[目录更新](https://cyanseek.github.io/awesome-world-models/updates.html) · [Atom 订阅](https://cyanseek.github.io/awesome-world-models/updates.xml)**：持续查看有日期的新收录和纠错；目录维护日期与论文发表日期分开记录。
 - **[可搜索网页目录](https://cyanseek.github.io/awesome-world-models/)：** 即时双语搜索、可分享筛选条件、移动端友好且不使用分析追踪。
 - **[中文目录](CATALOG.zh-CN.md)：** 按研究方向分组的全部条目。
 - **[English catalog](CATALOG.md)：** 对应的英文条目和产物标签。

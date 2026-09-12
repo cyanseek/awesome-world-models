@@ -2,7 +2,11 @@
 
 const copy = {
   en: {
-    repository: "Repository", eyebrow: "A map of models that predict", headline: "Choose the world-model path that matches your question.",
+    repository: "Repository",
+    resourceNotes: "Resource notes",
+    resourceIndex: "All resource notes",
+    updates: "Catalog updates",
+    subscribe: "Subscribe via Atom", eyebrow: "A map of models that predict", headline: "Choose the world-model path that matches your question.",
     lede: "Search a compact bilingual catalog by research role, learning stage, resource type, and public artifact.",
     resources: "curated resources", codeAvailable: "with public code", tracks: "research tracks", catalog: "Catalog", find: "Filter the field",
     clear: "Clear filters", searchLabel: "Search titles and bilingual summaries", searchPlaceholder: "Try “planning”, “视频”, or “Dreamer”",
@@ -15,7 +19,11 @@ const copy = {
     matches: (count) => `${count} ${count === 1 ? "resource" : "resources"}`,
   },
   zh: {
-    repository: "代码仓库", eyebrow: "预测式模型的路线地图", headline: "选择与你的问题真正对应的世界模型路线。",
+    repository: "代码仓库",
+    resourceNotes: "资源阅读卡",
+    resourceIndex: "全部资源阅读卡",
+    updates: "目录更新",
+    subscribe: "通过 Atom 订阅", eyebrow: "预测式模型的路线地图", headline: "选择与你的问题真正对应的世界模型路线。",
     lede: "按研究角色、学习阶段、资源类型和公开产物检索紧凑的双语目录。",
     resources: "项精选资源", codeAvailable: "项提供公开代码", tracks: "个研究方向", catalog: "资源目录", find: "筛选领域资源",
     clear: "清除筛选", searchLabel: "搜索标题与中英文摘要", searchPlaceholder: "试试“规划”、“video”或“Dreamer”",
@@ -111,6 +119,10 @@ function createCard(item) {
   item.artifacts.forEach((artifact) => { const badge = document.createElement("span"); badge.textContent = labels.artifact[language][artifact]; artifacts.append(badge); });
   const links = document.createElement("div"); links.className = "link-list";
   item.links.forEach((link) => links.append(externalLink(link.url, labels.link[language][link.label])));
+  const notes = document.createElement("a");
+  notes.href = `resources/${item.id}.html`;
+  notes.textContent = copy[language].resourceNotes;
+  links.append(notes);
   card.append(meta, title, trackName, summary, artifacts, links);
   return card;
 }
