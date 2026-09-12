@@ -34,6 +34,10 @@ Plausible frames, low reconstruction loss, useful representations, correct dynam
 - Corrections to titles, links, artifact labels, and scope take priority over adding more entries.
 - New work is not automatically better. We favor durable landmarks, open evaluation paths, and resources that clarify decisions.
 
+## Dates and versions
+
+`year` follows the publication year of the linked primary document: the initial preprint year for an arXiv record, the proceedings year for a conference paper, or the release year for an official report. It is not the catalog review date. A newer preprint revision does not change the original year. Artifact labels describe the links actually included; a project page alone does not establish public code or weights.
+
 ## Language parity
 
 English and Chinese files are equal public interfaces. A contribution is incomplete if it changes the scope, labels, instructions, or promises in only one language.

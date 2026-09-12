@@ -6,7 +6,7 @@
     "title_zh": "Awesome World Models：世界模型精选指南",
     "description": "A decision-first, bilingual guide to learned dynamics, predictive representations, interactive simulators, and evaluation.",
     "description_zh": "面向学习动力学、预测表征、交互式模拟器与评测的决策优先双语指南。",
-    "updated": "2026-08-30"
+    "updated": "2026-09-12"
   },
   "tracks": [
     {
@@ -72,17 +72,30 @@
     {
       "id": "planet",
       "title": "PlaNet: Learning Latent Dynamics for Planning from Pixels",
-      "year": 2019,
+      "year": 2018,
       "kind": "model",
       "track": "control",
       "level": "start",
       "summary_en": "Establishes latent dynamics planning from images and makes the model-predictive-control loop explicit.",
       "summary_zh": "奠定从图像学习潜在动力学进行规划的路线，并清楚呈现模型预测控制闭环。",
-      "artifacts": ["paper", "project", "public-code"],
+      "artifacts": [
+        "paper",
+        "project",
+        "public-code"
+      ],
       "links": [
-        {"label": "paper", "url": "https://arxiv.org/abs/1811.04551"},
-        {"label": "project", "url": "https://planetrl.github.io/"},
-        {"label": "code", "url": "https://github.com/google-research/planet"}
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/1811.04551"
+        },
+        {
+          "label": "project",
+          "url": "https://planetrl.github.io/"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/google-research/planet"
+        }
       ]
     },
     {
@@ -302,18 +315,31 @@
     },
     {
       "id": "diamond",
-      "title": "DIAMOND: Diffusion for World Modeling",
+      "title": "DIAMOND: Diffusion for World Modeling: Visual Details Matter in Atari",
       "year": 2024,
       "kind": "model",
       "track": "interactive-video",
       "level": "build",
       "summary_en": "An open diffusion world model with agent-learning experiments and a tractable code path.",
       "summary_zh": "开放的扩散世界模型，包含智能体学习实验与可检查的代码路径。",
-      "artifacts": ["paper", "project", "public-code"],
+      "artifacts": [
+        "paper",
+        "project",
+        "public-code"
+      ],
       "links": [
-        {"label": "paper", "url": "https://arxiv.org/abs/2405.12399"},
-        {"label": "project", "url": "https://diamond-wm.github.io/"},
-        {"label": "code", "url": "https://github.com/eloialonso/diamond"}
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2405.12399"
+        },
+        {
+          "label": "project",
+          "url": "https://diamond-wm.github.io/"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/eloialonso/diamond"
+        }
       ]
     },
     {
@@ -325,11 +351,24 @@
       "level": "build",
       "summary_en": "An open, real-time action-conditioned Minecraft world model useful for inspecting interactive generation end to end.",
       "summary_zh": "开放的实时动作条件 Minecraft 世界模型，适合端到端检查交互式生成。",
-      "artifacts": ["paper", "public-code", "weights"],
+      "artifacts": [
+        "report",
+        "public-code",
+        "weights"
+      ],
       "links": [
-        {"label": "paper", "url": "https://arxiv.org/abs/2411.03425"},
-        {"label": "code", "url": "https://github.com/etched-ai/open-oasis"},
-        {"label": "weights", "url": "https://huggingface.co/Etched/oasis-500m"}
+        {
+          "label": "report",
+          "url": "https://oasis-model.github.io/"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/etched-ai/open-oasis"
+        },
+        {
+          "label": "weights",
+          "url": "https://huggingface.co/Etched/oasis-500m"
+        }
       ]
     },
     {
@@ -428,17 +467,31 @@
     {
       "id": "ale",
       "title": "Arcade Learning Environment",
-      "year": 2013,
+      "year": 2012,
       "kind": "benchmark",
       "track": "evaluation",
       "level": "start",
       "summary_en": "The controlled Atari interface behind many classic world-model and model-based reinforcement-learning comparisons.",
       "summary_zh": "许多经典世界模型与基于模型强化学习比较所使用的受控 Atari 接口。",
-      "artifacts": ["paper", "benchmark", "public-code", "docs"],
+      "artifacts": [
+        "paper",
+        "benchmark",
+        "public-code",
+        "docs"
+      ],
       "links": [
-        {"label": "paper", "url": "https://arxiv.org/abs/1207.4708"},
-        {"label": "code", "url": "https://github.com/Farama-Foundation/Arcade-Learning-Environment"},
-        {"label": "docs", "url": "https://ale.farama.org/"}
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/1207.4708"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/Farama-Foundation/Arcade-Learning-Environment"
+        },
+        {
+          "label": "docs",
+          "url": "https://ale.farama.org/"
+        }
       ]
     },
     {
@@ -470,6 +523,221 @@
         {"label": "paper", "url": "https://arxiv.org/abs/2310.08710"},
         {"label": "code", "url": "https://github.com/waymo-research/waymax"},
         {"label": "docs", "url": "https://waymo-research.github.io/waymax/docs/getting_started.html"}
+      ]
+    },
+    {
+      "id": "dreamer4",
+      "title": "Dreamer 4: Training Agents Inside of Scalable World Models",
+      "year": 2025,
+      "kind": "model",
+      "track": "control",
+      "level": "deepen",
+      "summary_en": "Studies policy learning inside a video world model from offline experience; separates imagination training from further interaction with the real environment.",
+      "summary_zh": "研究从离线经验出发在视频世界模型内部学习策略，区分想象训练与额外真实环境交互。",
+      "artifacts": [
+        "paper",
+        "project"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2509.24527"
+        },
+        {
+          "label": "project",
+          "url": "https://danijar.com/project/dreamer4/"
+        }
+      ]
+    },
+    {
+      "id": "world-models-roadmap",
+      "title": "A Definition and Roadmap for World Models",
+      "year": 2026,
+      "kind": "paper",
+      "track": "representations",
+      "level": "start",
+      "summary_en": "A July 2026 perspective that organizes definitions, prediction targets, and development stages across world-model research.",
+      "summary_zh": "2026 年 7 月观点文章，梳理世界模型研究的定义、预测目标和发展阶段。",
+      "artifacts": [
+        "paper"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2607.06401"
+        }
+      ]
+    },
+    {
+      "id": "genie3",
+      "title": "Genie 3: A New Frontier for World Models",
+      "year": 2025,
+      "kind": "report",
+      "track": "interactive-video",
+      "level": "deepen",
+      "summary_en": "An official report on real-time controllable generated environments; useful for studying interaction and consistency limits without implying public training code or weights.",
+      "summary_zh": "实时可控生成环境的官方报告，适合研究交互和一致性限制；不据此推断训练代码或权重已公开。",
+      "artifacts": [
+        "report"
+      ],
+      "links": [
+        {
+          "label": "report",
+          "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+        }
+      ]
+    },
+    {
+      "id": "lingbot-world",
+      "title": "LingBot-World: Advancing Open-source World Models",
+      "year": 2026,
+      "kind": "model",
+      "track": "interactive-video",
+      "level": "build",
+      "summary_en": "An open world-model codebase for controllable video simulation; inspect temporal consistency and action control separately from visual quality.",
+      "summary_zh": "面向可控视频模拟的开放世界模型代码库；应分别考察时间一致性、动作控制和视觉质量。",
+      "artifacts": [
+        "paper",
+        "public-code"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2601.20540"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/Robbyant/lingbot-world"
+        }
+      ]
+    },
+    {
+      "id": "lingbot-va",
+      "title": "LingBot-VA: Causal World Modeling for Robot Control",
+      "year": 2026,
+      "kind": "model",
+      "track": "robotics",
+      "level": "build",
+      "summary_en": "Joint causal video-action modeling connects future prediction with robot control; compare action outcomes and visual predictions under the same evaluation setting.",
+      "summary_zh": "联合因果视频动作建模把未来预测与机器人控制连接起来，适合在同一评测设置下对照动作结果与视觉预测。",
+      "artifacts": [
+        "paper",
+        "public-code"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2601.21998"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/Robbyant/lingbot-va"
+        }
+      ]
+    },
+    {
+      "id": "cosmos-predict25",
+      "title": "Cosmos-Predict2.5: World Simulation with Video Foundation Models for Physical AI",
+      "year": 2025,
+      "kind": "model",
+      "track": "interactive-video",
+      "level": "build",
+      "summary_en": "Unifies text-, image-, and video-conditioned world simulation; useful for comparing conditioning interfaces and prediction fidelity in physical-AI workflows.",
+      "summary_zh": "统一文本、图像和视频条件的世界模拟，适合比较物理 AI 流程中的条件接口与预测保真度。",
+      "artifacts": [
+        "paper",
+        "public-code"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2511.00062"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/NVIDIA-Cosmos/cosmos-predict2.5"
+        }
+      ]
+    },
+    {
+      "id": "gaia2",
+      "title": "GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving",
+      "year": 2025,
+      "kind": "model",
+      "track": "driving",
+      "level": "deepen",
+      "summary_en": "Extends driving world modeling to controllable multi-camera generation; inspect view consistency and conditioning rather than treating video realism as driving safety.",
+      "summary_zh": "把驾驶世界建模扩展到可控多相机生成；应关注视角一致性和条件控制，不把视频逼真等同于驾驶安全。",
+      "artifacts": [
+        "paper"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2503.20523"
+        }
+      ]
+    },
+    {
+      "id": "worldscore",
+      "title": "WorldScore: A Unified Evaluation Benchmark for World Generation",
+      "year": 2025,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "deepen",
+      "summary_en": "Evaluates camera-controlled world generation through controllability, quality, and dynamics; complements control-task benchmarks without establishing policy utility.",
+      "summary_zh": "从可控性、质量和动态三个方面评估相机控制的世界生成，可补充控制任务基准，但不直接证明策略收益。",
+      "artifacts": [
+        "paper",
+        "project"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2504.00983"
+        },
+        {
+          "label": "project",
+          "url": "https://haoyi-duan.github.io/WorldScore/"
+        }
+      ]
+    },
+    {
+      "id": "syncworld",
+      "title": "SyncWorld: Visual Calibration Enables World Models as Zero-Shot Simulators",
+      "year": 2026,
+      "kind": "model",
+      "track": "robotics",
+      "level": "deepen",
+      "summary_en": "A September 2026 preprint using visual calibration to specify action-to-image mappings across setups; useful for inspecting context requirements behind zero-shot simulation claims.",
+      "summary_zh": "2026 年 9 月预印本，通过视觉校准指定不同配置的动作到图像映射，适合核对零样本模拟所依赖的上下文条件。",
+      "artifacts": [
+        "paper"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2609.09155"
+        }
+      ]
+    },
+    {
+      "id": "waymo-world-model",
+      "title": "The Waymo World Model: A New Frontier for Autonomous Driving Simulation",
+      "year": 2026,
+      "kind": "report",
+      "track": "driving",
+      "level": "deepen",
+      "summary_en": "An official account of adapting Genie 3 for driving simulation, including camera and lidar outputs; a system report rather than an open simulator release.",
+      "summary_zh": "官方介绍将 Genie 3 适配为驾驶模拟器并生成相机和激光雷达输出；属于系统报告，不标注为开放模拟器。",
+      "artifacts": [
+        "report"
+      ],
+      "links": [
+        {
+          "label": "report",
+          "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/"
+        }
       ]
     }
   ]

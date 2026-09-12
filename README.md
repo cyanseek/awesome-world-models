@@ -7,7 +7,7 @@
 
 **A decision-first, bilingual guide to learned dynamics, predictive representations, interactive simulators, and evaluation.** It helps you choose a conceptual lineage and a checkable experiment instead of treating every video generator as a world model.
 
-[中文](README.zh-CN.md) · [Search the catalog](https://cyanseek.github.io/awesome-world-models/) · [Browse all 27 entries](CATALOG.md) · [Use the JSON data](data/catalog.json)
+[中文](README.zh-CN.md) · [Search the catalog](https://cyanseek.github.io/awesome-world-models/) · [Browse all 37 entries](CATALOG.md) · [Use the JSON data](data/catalog.json)
 
 ## Why this guide
 
@@ -33,6 +33,17 @@ Artifact labels are availability metadata—not reproduction claims or endorseme
 | Study driving-world simulation | [GAIA-1](https://arxiv.org/abs/2309.17080) | DriveDreamer → Waymax |
 
 For each row, ask what is predicted, what conditions the prediction, how actions affect the future, and which downstream decision is evaluated.
+
+## Continue with current research
+
+| Question | Reading route |
+|---|---|
+| Which definition fits my experiment? | [A Definition and Roadmap for World Models](https://arxiv.org/abs/2607.06401) → a track with an explicit prediction target and evaluation. |
+| Can a model support learning and control? | [Dreamer 4](https://arxiv.org/abs/2509.24527) → [LingBot-VA](https://arxiv.org/abs/2601.21998) → [SyncWorld](https://arxiv.org/abs/2609.09155). |
+| How should I evaluate generated worlds? | [Genie 3](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) and [Cosmos-Predict2.5](https://arxiv.org/abs/2511.00062) → [WorldScore](https://arxiv.org/abs/2504.00983). |
+| What changes in driving simulation? | [GAIA-2](https://arxiv.org/abs/2503.20523) → [Waymo World Model](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/); inspect conditioning and sensor outputs. |
+
+SyncWorld is a September 2026 preprint. Genie 3 and Waymo World Model are official system reports; these entries do not imply an open simulator release. WorldScore evaluates generation, while control gains require downstream task evidence.
 
 ## Explore the catalog
 
@@ -80,7 +91,7 @@ A resource belongs when it learns or evaluates environment dynamics, predictive 
 | `Build` | Has public artifacts that support hands-on inspection or implementation. |
 | `code`, `weights`, `benchmark`, `docs` | A public locator exists for that artifact. Availability does not establish correctness, reproducibility, or license compatibility. |
 
-The catalog was last reviewed on **2026-08-30**. A reachable link proves only that a resource can be located; it does not verify a paper's claims.
+The catalog was last reviewed on **2026-09-12**. A reachable link proves only that a resource can be located; it does not verify a paper's claims.
 
 ## Contributing
 

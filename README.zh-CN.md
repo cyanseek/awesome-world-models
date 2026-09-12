@@ -7,7 +7,7 @@
 
 **面向学习动力学、预测表征、交互式模拟器与评测的决策优先双语指南。** 它帮助你选择一条概念脉络和一个可检查实验，而不是把每个视频生成器都直接称为世界模型。
 
-[English](README.md) · [搜索目录](https://cyanseek.github.io/awesome-world-models/) · [浏览全部 27 项](CATALOG.zh-CN.md) · [使用 JSON 数据](data/catalog.json)
+[English](README.md) · [搜索目录](https://cyanseek.github.io/awesome-world-models/) · [浏览全部 37 项](CATALOG.zh-CN.md) · [使用 JSON 数据](data/catalog.json)
 
 ## 为什么做这份指南
 
@@ -33,6 +33,17 @@
 | 研究驾驶世界模拟 | [GAIA-1](https://arxiv.org/abs/2309.17080) | DriveDreamer → Waymax |
 
 阅读每一行时都应追问：模型预测什么、条件是什么、动作怎样改变未来、最终评测哪一种决策。
+
+## 继续阅读近期研究
+
+| 问题 | 阅读路线 |
+|---|---|
+| 哪种定义适合我的实验？ | [世界模型定义与路线图](https://arxiv.org/abs/2607.06401) → 选择预测目标和评测明确的研究方向。 |
+| 模型能否支持学习与控制？ | [Dreamer 4](https://arxiv.org/abs/2509.24527) → [LingBot-VA](https://arxiv.org/abs/2601.21998) → [SyncWorld](https://arxiv.org/abs/2609.09155)。 |
+| 怎样评估生成世界？ | [Genie 3](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) 和 [Cosmos-Predict2.5](https://arxiv.org/abs/2511.00062) → [WorldScore](https://arxiv.org/abs/2504.00983)。 |
+| 驾驶模拟有哪些变化？ | [GAIA-2](https://arxiv.org/abs/2503.20523) → [Waymo World Model](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/)，核对条件输入与传感器输出。 |
+
+SyncWorld 是 2026 年 9 月预印本。Genie 3 和 Waymo World Model 属于官方系统报告，不据此推断已有开放模拟器。WorldScore 评估生成质量，控制收益仍需要下游任务证据。
 
 ## 探索目录
 
@@ -80,7 +91,7 @@
 | `动手` | 有支持实际检查或实现的公开产物。 |
 | `代码`、`权重`、`基准`、`文档` | 存在对应公开定位链接；可获得不代表正确、可复现或许可证兼容。 |
 
-本目录最近一次核对日期是 **2026-08-30**。链接可访问只说明资源能够定位，不能验证论文结论。
+本目录最近一次核对日期是 **2026-09-12**。链接可访问只说明资源能够定位，不能验证论文结论。
 
 ## 参与贡献
 
