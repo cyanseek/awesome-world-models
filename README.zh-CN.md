@@ -115,6 +115,7 @@ python -m unittest discover -s tests -v
 - [Learning to Model the World](https://github.com/JiahuaDong/Awesome-World-Models) — 按世界模型综述分类组织的资源。
 - [Awesome VLA & WAM](https://github.com/DravenALG/awesome-vla-wam) — 连接世界动作模型与 VLA 系统的机器人方向列表。
 - [Awesome VLA](https://github.com/cyanseek/awesome-vla) — 面向视觉-语言-动作系统的配套决策指南。
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — 补充机器人方向的世界模型、仿真工具、数据集与评测基准。
 
 ## 许可证
 
