@@ -115,6 +115,7 @@ Please add primary links, a specific reason for inclusion, and matching English/
 - [Learning to Model the World](https://github.com/JiahuaDong/Awesome-World-Models) — resources organized around a world-model survey taxonomy.
 - [Awesome VLA & WAM](https://github.com/DravenALG/awesome-vla-wam) — robotics-focused coverage connecting world-action models and VLA systems.
 - [Awesome VLA](https://github.com/cyanseek/awesome-vla) — the companion decision guide for vision-language-action systems.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — adjacent robotics references for world models, simulators, datasets, and benchmarks.
 
 ## License
 
